@@ -1,16 +1,37 @@
-## Hi there 👋
+# Muammer Coşkun
 
-<!--
-**muammer-coskun/muammer-coskun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**C++ / Qt Software Engineer | Backend & Embedded Linux**
 
-Here are some ideas to get you started:
+Electrical and Electronics Engineer with 7 years of experience
+in software development and industrial automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work spans embedded Linux systems, backend services,
+device and network communication, and desktop applications.
+
+## C++ & Qt Development
+
+- Backend Services and Systems Programming
+- Desktop Applications with Qt Widgets
+- Multithreading and Synchronization
+- PostgreSQL Database Integration
+- Industrial Automation Software
+
+## Embedded Linux & Kernel Development
+
+- Custom Linux Systems and Root Filesystems (RootFS)
+- Kernel Configuration, Compilation and Patching
+- Device Tree Configuration
+- Device Driver Development and Integration
+- ARM / ARM64 Cross-Compilation
+- System Debugging and Performance Optimization
+
+## Networking & Communication
+
+- TCP/IP and Socket Programming
+- Serial Port Communication
+- WebSocket and Socket.IO
+- Real-Time Data Exchange
+
+## Additional Experience
+
+- Basic web development with Node.js, React and PHP
